@@ -1,91 +1,100 @@
 [ {
-  "Order" : "D3538",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*D3538-6-5*",
-  "Store Name" : "Defence Colony",
+  "Order" : "C5535",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5535-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5535",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5535-2-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5535",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5535-3-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5535",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5535-5-3*",
+  "Store Name" : "CR Park",
   "Garment" : "Pants",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G20804",
+  "Order" : "C5537",
   "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-16-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-18-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-21-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-22-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-23-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-24-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-25-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G20804",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*G20804-26-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "S4089",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*S4089-1-4*",
-  "Store Name" : "Saket",
+  "Barcode" : "*C5537-1-3*",
+  "Store Name" : "CR Park",
   "Garment" : "Garment 1",
-  "Service" : "WI",
+  "Service" : "WF",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5555",
+  "Due Date" : "04 Dec 2026",
+  "Barcode" : "*C5555-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "T Shirt",
+  "Service" : "SPO",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5555",
+  "Due Date" : "04 Dec 2026",
+  "Barcode" : "*C5555-2-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Jeans",
+  "Service" : "SPO",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5555",
+  "Due Date" : "04 Dec 2026",
+  "Barcode" : "*C5555-3-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Pants",
+  "Service" : "SPO",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5555",
+  "Due Date" : "04 Dec 2026",
+  "Barcode" : "*C5555-4-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "SPO",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5555",
+  "Due Date" : "04 Dec 2026",
+  "Barcode" : "*C5555-5-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "SPO",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "S4088",
+  "Due Date" : "02 Dec 2026",
+  "Barcode" : "*S4088-1-4*",
+  "Store Name" : "Saket",
+  "Garment" : "Pants",
+  "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 } ]
