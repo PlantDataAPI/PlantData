@@ -1,100 +1,73 @@
 [ {
   "Order" : "C5535",
   "Due Date" : "03 Dec 2026",
-  "Barcode" : "*C5535-1-3*",
+  "Barcode" : "*C5535-6-3*",
   "Store Name" : "CR Park",
-  "Garment" : "Shirt",
+  "Garment" : "Pillow Covers (Cotton)",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
   "Order" : "C5535",
   "Due Date" : "03 Dec 2026",
-  "Barcode" : "*C5535-2-3*",
+  "Barcode" : "*C5535-7-3*",
   "Store Name" : "CR Park",
-  "Garment" : "Shirt",
+  "Garment" : "Pillow Covers (Cotton)",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
   "Order" : "C5535",
   "Due Date" : "03 Dec 2026",
-  "Barcode" : "*C5535-3-3*",
+  "Barcode" : "*C5535-8-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Bed Spread Double",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5536",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5536-1-3*",
   "Store Name" : "CR Park",
   "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "C5535",
+  "Order" : "C5536",
   "Due Date" : "03 Dec 2026",
-  "Barcode" : "*C5535-5-3*",
+  "Barcode" : "*C5536-2-3*",
   "Store Name" : "CR Park",
-  "Garment" : "Pants",
+  "Garment" : "Jeans",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "C5537",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*C5537-1-3*",
+  "Order" : "C5546",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*C5546-1-3*",
   "Store Name" : "CR Park",
   "Garment" : "Garment 1",
   "Service" : "WF",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "C5555",
+  "Order" : "C5550",
   "Due Date" : "04 Dec 2026",
-  "Barcode" : "*C5555-1-3*",
+  "Barcode" : "*C5550-1-3*",
   "Store Name" : "CR Park",
-  "Garment" : "T Shirt",
-  "Service" : "SPO",
+  "Garment" : "Garment 1",
+  "Service" : "WF",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "C5555",
-  "Due Date" : "04 Dec 2026",
-  "Barcode" : "*C5555-2-3*",
-  "Store Name" : "CR Park",
-  "Garment" : "Jeans",
-  "Service" : "SPO",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "C5555",
-  "Due Date" : "04 Dec 2026",
-  "Barcode" : "*C5555-3-3*",
-  "Store Name" : "CR Park",
-  "Garment" : "Pants",
-  "Service" : "SPO",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "C5555",
-  "Due Date" : "04 Dec 2026",
-  "Barcode" : "*C5555-4-3*",
-  "Store Name" : "CR Park",
-  "Garment" : "Shirt",
-  "Service" : "SPO",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "C5555",
-  "Due Date" : "04 Dec 2026",
-  "Barcode" : "*C5555-5-3*",
-  "Store Name" : "CR Park",
-  "Garment" : "Shirt",
-  "Service" : "SPO",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "S4088",
-  "Due Date" : "02 Dec 2026",
-  "Barcode" : "*S4088-1-4*",
-  "Store Name" : "Saket",
-  "Garment" : "Pants",
-  "Service" : "DC",
+  "Order" : "D3546",
+  "Due Date" : "03 Dec 2026",
+  "Barcode" : "*D3546-1-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Garment 1",
+  "Service" : "WI",
   "Receive in workshop" : "",
   "Customer" : ""
 } ]
