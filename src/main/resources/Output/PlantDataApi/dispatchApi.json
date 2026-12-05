@@ -1,10 +1,10 @@
 [ {
-  "Order" : "G20817",
-  "Due Date" : "05 Dec 2026",
-  "Barcode" : "*G20817-1-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Garment 1",
-  "Service" : "LA",
+  "Order" : "C5557",
+  "Due Date" : "06 Dec 2026",
+  "Barcode" : "*C5557-9-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "T Shirt",
+  "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 } ]
