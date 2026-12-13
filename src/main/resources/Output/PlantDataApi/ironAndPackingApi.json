@@ -1,701 +1,155 @@
 [ {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-9-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-10-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Track Pant",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-11-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Track Pant",
-  "Service" : "DC"
-}, {
-  "Order" : "G20929",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20929-1-1*",
-  "Customer" : "Mr mahender sir",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20929",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20929-2-1*",
-  "Customer" : "Mr mahender sir",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20929",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20929-3-1*",
-  "Customer" : "Mr mahender sir",
-  "Garment" : "Pullover",
-  "Service" : "DC"
-}, {
-  "Order" : "G20929",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20929-4-1*",
-  "Customer" : "Mr mahender sir",
-  "Garment" : "Pullover",
-  "Service" : "DC"
-}, {
-  "Order" : "G20929",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20929-5-1*",
-  "Customer" : "Mr mahender sir",
-  "Garment" : "Pullover",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-1-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-2-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-3-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-4-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-5-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-6-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-7-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-8-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Pyjama (Light)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20930",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20930-11-1*",
-  "Customer" : "vinesh chandel",
-  "Garment" : "Kurta Light",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-6-1*",
-  "Customer" : "diana",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-7-1*",
-  "Customer" : "diana",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-8-1*",
-  "Customer" : "diana",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-9-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-10-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-11-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-12-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-13-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-14-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-15-1*",
-  "Customer" : "diana",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-16-1*",
-  "Customer" : "diana",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20931",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20931-17-1*",
-  "Customer" : "diana",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20932",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20932-1-1*",
-  "Customer" : "Namita Sethi",
-  "Garment" : "Longcoat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20933",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20933-1-1*",
-  "Customer" : "Ms pinky chaudhry",
-  "Garment" : "Jacket (heavy)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20933",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20933-2-1*",
-  "Customer" : "Ms pinky chaudhry",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20937",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20937-1-1*",
-  "Customer" : "Mr umesh",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20937",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20937-2-1*",
-  "Customer" : "Mr umesh",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20942",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20942-1-1*",
-  "Customer" : "shakti",
+  "Order" : "C5608",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5608-1-3*",
+  "Customer" : "Dr Jaskaran Singh",
   "Garment" : "Garment 1",
   "Service" : "LA"
 }, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-2-1*",
-  "Customer" : "Ms Rinki dahiya",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-3-1*",
-  "Customer" : "Ms Rinki dahiya",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-1-3*",
+  "Customer" : "Dr Jaskaran Singh",
   "Garment" : "Pants",
   "Service" : "DC"
 }, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-4-1*",
-  "Customer" : "Ms Rinki dahiya",
-  "Garment" : "Track Pant",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-2-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-5-1*",
-  "Customer" : "Ms Rinki dahiya",
-  "Garment" : "Track Pant",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-3-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-6-1*",
-  "Customer" : "Ms Rinki dahiya",
-  "Garment" : "T Shirt",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-4-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20943",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20943-7-1*",
-  "Customer" : "Ms Rinki dahiya",
-  "Garment" : "T Shirt",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-5-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Bed Spread Double",
   "Service" : "DC"
 }, {
-  "Order" : "G20944",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20944-9-1*",
-  "Customer" : "babita goyal",
-  "Garment" : "Long Coat",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-6-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Pants",
   "Service" : "DC"
 }, {
-  "Order" : "G20945",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20945-1-1*",
-  "Customer" : "Mr jaideep",
-  "Garment" : "Coat",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-7-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Pants",
   "Service" : "DC"
 }, {
-  "Order" : "G20945",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20945-2-1*",
-  "Customer" : "Mr jaideep",
-  "Garment" : "Coat",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-8-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Pants",
   "Service" : "DC"
 }, {
-  "Order" : "S4126",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4126-1-4*",
-  "Customer" : "DR PREETI",
-  "Garment" : "Coat",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-9-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Pants",
   "Service" : "DC"
 }, {
-  "Order" : "S4126",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4126-2-4*",
-  "Customer" : "DR PREETI",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "S4126",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4126-3-4*",
-  "Customer" : "DR PREETI",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "S4126",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4126-4-4*",
-  "Customer" : "DR PREETI",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "S4129",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4129-4-4*",
-  "Customer" : "rashmi",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "S4129",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*S4129-5-4*",
-  "Customer" : "rashmi",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "S4136",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4136-4-4*",
-  "Customer" : "Ms bhavishah",
-  "Garment" : "Top (Light)",
-  "Service" : "DC"
-}, {
-  "Order" : "S4136",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4136-6-4*",
-  "Customer" : "Ms bhavishah",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-10-3*",
+  "Customer" : "Dr Jaskaran Singh",
   "Garment" : "Kurta Light",
   "Service" : "DC"
 }, {
-  "Order" : "S4137",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4137-6-4*",
-  "Customer" : "Ms sanchita",
-  "Garment" : "Top (Medium)",
-  "Service" : "DC"
-}, {
-  "Order" : "S4137",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4137-7-4*",
-  "Customer" : "Ms sanchita",
-  "Garment" : "Top (Medium)",
-  "Service" : "DC"
-}, {
-  "Order" : "S4137",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4137-8-4*",
-  "Customer" : "Ms sanchita",
-  "Garment" : "Top (Light)",
-  "Service" : "DC"
-}, {
-  "Order" : "S4139",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*S4139-1-4*",
-  "Customer" : "shantanu",
-  "Garment" : "Pants",
-  "Service" : "PRDC"
-}, {
-  "Order" : "D3564",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*D3564-7-5*",
-  "Customer" : "Mr Manuj Gupta",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-11-3*",
+  "Customer" : "Dr Jaskaran Singh",
   "Garment" : "T Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "D3575",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3575-1-5*",
-  "Customer" : "Mr Vivek Rongali",
+  "Order" : "C5609",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*C5609-12-3*",
+  "Customer" : "Dr Jaskaran Singh",
+  "Garment" : "Sweater (Full Sleeve)",
+  "Service" : "DC"
+}, {
+  "Order" : "G20947",
+  "Due Date" : "12 Dec 2026",
+  "Barcode" : "*G20947-3-1*",
+  "Customer" : "Mr Shakti",
   "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "D3575",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3575-2-5*",
-  "Customer" : "Mr Vivek Rongali",
-  "Garment" : "Shirt",
+  "Order" : "G20955",
+  "Due Date" : "12 Dec 2026",
+  "Barcode" : "*G20955-5-1*",
+  "Customer" : "Mrs isabel",
+  "Garment" : "Sweater (Full Sleeve)",
   "Service" : "DC"
 }, {
-  "Order" : "D3575",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3575-3-5*",
-  "Customer" : "Mr Vivek Rongali",
-  "Garment" : "Shirt",
-  "Service" : "DC"
+  "Order" : "S4151",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4151-1-4*",
+  "Customer" : "seema Thakur",
+  "Garment" : "Pyjama (Light)",
+  "Service" : "PRDC"
 }, {
-  "Order" : "D3575",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3575-4-5*",
-  "Customer" : "Mr Vivek Rongali",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "D3576",
-  "Due Date" : "10 Dec 2026",
-  "Barcode" : "*D3576-1-5*",
-  "Customer" : "Ms sunaina",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "D3578",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3578-3-5*",
-  "Customer" : "Ms Samkiti Jain",
+  "Order" : "S4151",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4151-2-4*",
+  "Customer" : "seema Thakur",
   "Garment" : "Sweat Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "D3579",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3579-1-5*",
-  "Customer" : "Sumeru INC",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "D3579",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3579-2-5*",
-  "Customer" : "Sumeru INC",
+  "Order" : "S4153",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4153-1-4*",
+  "Customer" : "MRS RUDRA",
   "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "D3579",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3579-6-5*",
-  "Customer" : "Sumeru INC",
-  "Garment" : "Pyjama (Light)",
-  "Service" : "DC"
-}, {
-  "Order" : "D3580",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*D3580-1-5*",
-  "Customer" : "Rambrikhs",
-  "Garment" : "Pyjama (Light)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-1-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Waist Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-2-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Waist Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-3-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Waist Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-4-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Waist Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-5-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-6-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-7-1*",
-  "Customer" : "Mr kiran",
+  "Order" : "S4153",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4153-2-4*",
+  "Customer" : "MRS RUDRA",
   "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-8-1*",
-  "Customer" : "Mr kiran",
+  "Order" : "S4153",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4153-3-4*",
+  "Customer" : "MRS RUDRA",
   "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-9-1*",
-  "Customer" : "Mr kiran",
+  "Order" : "S4153",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4153-4-4*",
+  "Customer" : "MRS RUDRA",
   "Garment" : "Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-13-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Track Pant",
-  "Service" : "DC"
-}, {
-  "Order" : "G20888",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20888-16-1*",
-  "Customer" : "Mr kiran",
-  "Garment" : "Socks Left",
-  "Service" : "DC"
-}, {
-  "Order" : "G20890",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20890-10-1*",
-  "Customer" : "Ms shivangi goel",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20899",
-  "Due Date" : "09 Dec 2026",
-  "Barcode" : "*G20899-1-1*",
-  "Customer" : "Ms simran",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20910",
-  "Due Date" : "10 Dec 2026",
-  "Barcode" : "*G20910-1-1*",
-  "Customer" : "Mr manish",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "G20917",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20917-1-1*",
-  "Customer" : "Ms shivangi goel",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20917",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20917-2-1*",
-  "Customer" : "Ms shivangi goel",
+  "Order" : "S4153",
+  "Due Date" : "14 Dec 2026",
+  "Barcode" : "*S4153-5-4*",
+  "Customer" : "MRS RUDRA",
   "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20917",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20917-3-1*",
-  "Customer" : "Ms shivangi goel",
-  "Garment" : "Sweater Half",
-  "Service" : "DC"
-}, {
-  "Order" : "G20917",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20917-4-1*",
-  "Customer" : "Ms shivangi goel",
-  "Garment" : "Kurta Light",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-1-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-2-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-3-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Pants",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-4-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-5-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-6-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20918",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20918-7-1*",
-  "Customer" : "vijeth kanahalli",
-  "Garment" : "T Shirt",
-  "Service" : "DC"
-}, {
-  "Order" : "G20923",
-  "Due Date" : "11 Dec 2026",
-  "Barcode" : "*G20923-1-1*",
-  "Customer" : "Ashok",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20925",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20925-1-1*",
-  "Customer" : "kamal mall",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20925",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20925-2-1*",
-  "Customer" : "kamal mall",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-1-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-5-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-6-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-7-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "G20928",
-  "Due Date" : "12 Dec 2026",
-  "Barcode" : "*G20928-8-1*",
-  "Customer" : "Shashi",
-  "Garment" : "Sweater (Full Sleeve)",
   "Service" : "DC"
 } ]
