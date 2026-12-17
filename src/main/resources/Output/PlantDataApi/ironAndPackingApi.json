@@ -8,13 +8,6 @@
 }, {
   "Order" : "D3601",
   "Due Date" : "17 Dec 2026",
-  "Barcode" : "*D3601-3-5*",
-  "Customer" : "Mr nadia",
-  "Garment" : "Coat",
-  "Service" : "DC"
-}, {
-  "Order" : "D3601",
-  "Due Date" : "17 Dec 2026",
   "Barcode" : "*D3601-5-5*",
   "Customer" : "Mr nadia",
   "Garment" : "Shirt",
@@ -57,24 +50,45 @@
 }, {
   "Order" : "D3603",
   "Due Date" : "17 Dec 2026",
-  "Barcode" : "*D3603-1-5*",
+  "Barcode" : "*D3603-2-5*",
   "Customer" : "Mr Manuj Gupta",
   "Garment" : "T Shirt",
   "Service" : "DC"
 }, {
   "Order" : "D3603",
   "Due Date" : "17 Dec 2026",
-  "Barcode" : "*D3603-2-5*",
+  "Barcode" : "*D3603-4-5*",
   "Customer" : "Mr Manuj Gupta",
   "Garment" : "T Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G20995",
-  "Due Date" : "16 Dec 2026",
-  "Barcode" : "*G20995-1-1*",
-  "Customer" : "Mr yoav",
+  "Order" : "D3603",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3603-6-5*",
+  "Customer" : "Mr Manuj Gupta",
+  "Garment" : "Pants",
+  "Service" : "DC"
+}, {
+  "Order" : "D3603",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3603-9-5*",
+  "Customer" : "Mr Manuj Gupta",
   "Garment" : "Shirt",
   "Service" : "DC"
+}, {
+  "Order" : "D3605",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3605-1-5*",
+  "Customer" : "Arti",
+  "Garment" : "Jacket",
+  "Service" : "DC"
+}, {
+  "Order" : "D3606",
+  "Due Date" : "18 Dec 2026",
+  "Barcode" : "*D3606-1-5*",
+  "Customer" : "Mr Pragyan",
+  "Garment" : "Garment 1",
+  "Service" : "WF"
 }, {
   "Order" : "G20995",
   "Due Date" : "16 Dec 2026",
@@ -89,13 +103,6 @@
   "Customer" : "Mr yoav",
   "Garment" : "Waist Coat",
   "Service" : "DC"
-}, {
-  "Order" : "G21011",
-  "Due Date" : "16 Dec 2026",
-  "Barcode" : "*G21011-1-1*",
-  "Customer" : "Mr abhyudaye",
-  "Garment" : "Garment 1",
-  "Service" : "WI"
 }, {
   "Order" : "G21015",
   "Due Date" : "17 Dec 2026",
@@ -123,13 +130,6 @@
   "Barcode" : "*G21015-4-1*",
   "Customer" : "Ms amrita",
   "Garment" : "Kurta Light",
-  "Service" : "DC"
-}, {
-  "Order" : "G21015",
-  "Due Date" : "17 Dec 2026",
-  "Barcode" : "*G21015-5-1*",
-  "Customer" : "Ms amrita",
-  "Garment" : "Kameez /Kurta (Heavy)",
   "Service" : "DC"
 }, {
   "Order" : "G21015",
