@@ -1,18 +1,36 @@
 [ {
-  "Order" : "S4159",
-  "Due Date" : "16 Dec 2026",
-  "Barcode" : "*S4159-1-4*",
-  "Store Name" : "Saket",
-  "Garment" : "Pyjama",
-  "Service" : "PRDC",
+  "Order" : "D3601",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3601-5-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Shirt",
+  "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "S4159",
-  "Due Date" : "16 Dec 2026",
-  "Barcode" : "*S4159-3-4*",
-  "Store Name" : "Saket",
-  "Garment" : "Kameez /Kurta (light)",
+  "Order" : "D3601",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3601-6-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "D3601",
+  "Due Date" : "17 Dec 2026",
+  "Barcode" : "*D3601-12-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "D3610",
+  "Due Date" : "18 Dec 2026",
+  "Barcode" : "*D3610-3-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
