@@ -1,1 +1,33 @@
-[ { } ]
+[ {
+  "Order" : "D3619",
+  "Due Date" : "21 Dec 2026",
+  "Barcode" : "*D3619-1-5*",
+  "Customer" : "Ms Sumeru INC",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Sent from store" : "19 Dec 2026 10:24:23 AM"
+}, {
+  "Order" : "D3619",
+  "Due Date" : "21 Dec 2026",
+  "Barcode" : "*D3619-2-5*",
+  "Customer" : "Ms Sumeru INC",
+  "Garment" : "Sweat Shirt",
+  "Service" : "DC",
+  "Sent from store" : "19 Dec 2026 10:24:23 AM"
+}, {
+  "Order" : "D3619",
+  "Due Date" : "21 Dec 2026",
+  "Barcode" : "*D3619-3-5*",
+  "Customer" : "Ms Sumeru INC",
+  "Garment" : "Shawl (lohi)",
+  "Service" : "DC",
+  "Sent from store" : "19 Dec 2026 10:24:23 AM"
+}, {
+  "Order" : "D3620",
+  "Due Date" : "20 Dec 2026",
+  "Barcode" : "*D3620-1-5*",
+  "Customer" : "Mr Abshieak",
+  "Garment" : "Coat",
+  "Service" : "DC",
+  "Sent from store" : "19 Dec 2026 10:24:23 AM"
+} ]
