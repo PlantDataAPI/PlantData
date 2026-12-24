@@ -1,9 +1,162 @@
 [ {
+  "Order" : "C5659",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5659-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5659",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5659-2-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Pants",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5659",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5659-3-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Pants",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5659",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5659-4-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Coat",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5659",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5659-5-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Waist Coat",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
   "Order" : "C5660",
   "Due Date" : "24 Dec 2026",
   "Barcode" : "*C5660-1-3*",
   "Store Name" : "CR Park",
   "Garment" : "Jacket",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5663",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5663-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Sweat Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5663",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5663-3-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Pants",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5663",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5663-4-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5663",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5663-5-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Waist Coat",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5663",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5663-6-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Waist Coat",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5665",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5665-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Garment 1",
+  "Service" : "WI",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5666",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5666-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5666",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5666-2-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5666",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5666-3-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5666",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5666-4-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5666",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5666-5-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Shirt",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "C5667",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*C5667-1-3*",
+  "Store Name" : "CR Park",
+  "Garment" : "Coat",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
@@ -116,182 +269,128 @@
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21099",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21099-1-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3629",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3629-2-5*",
+  "Store Name" : "Defence Colony",
   "Garment" : "Jeans",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21099",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21099-2-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21099",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21099-3-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21099",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21099-4-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Track Pant",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21099",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21099-5-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Longcoat",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21101",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21101-2-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Coat",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21101",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21101-3-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Coat",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-1-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-2-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-3-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Pants",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-4-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3629",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3629-3-5*",
+  "Store Name" : "Defence Colony",
   "Garment" : "Jeans",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-6-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3629",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3629-4-5*",
+  "Store Name" : "Defence Colony",
   "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-7-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3629",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3629-5-5*",
+  "Store Name" : "Defence Colony",
   "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21103",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21103-8-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3629",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3629-6-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Pants",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "D3632",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3632-1-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Pants",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "D3632",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3632-2-5*",
+  "Store Name" : "Defence Colony",
   "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-1-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Sweater (Full Sleeve)",
+  "Order" : "D3632",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3632-3-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Shirt",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-2-1*",
-  "Store Name" : "Greenpark",
+  "Order" : "D3634",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*D3634-1-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Garment 1",
+  "Service" : "WI",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "S4205",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*S4205-2-4*",
+  "Store Name" : "Saket",
+  "Garment" : "Pyjama",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "S4205",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*S4205-5-4*",
+  "Store Name" : "Saket",
+  "Garment" : "Under garment",
+  "Service" : "DC",
+  "Receive in workshop" : "",
+  "Customer" : ""
+}, {
+  "Order" : "S4206",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*S4206-1-4*",
+  "Store Name" : "Saket",
   "Garment" : "Jacket",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-3-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Jacket",
+  "Order" : "S4206",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*S4206-2-4*",
+  "Store Name" : "Saket",
+  "Garment" : "Jacket Half",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-4-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Jacket",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-5-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Coat",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21104",
-  "Due Date" : "24 Dec 2026",
-  "Barcode" : "*G21104-6-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Coat",
+  "Order" : "S4206",
+  "Due Date" : "25 Dec 2026",
+  "Barcode" : "*S4206-5-4*",
+  "Store Name" : "Saket",
+  "Garment" : "Long Jacket",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
