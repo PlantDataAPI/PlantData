@@ -1,63 +1,36 @@
 [ {
-  "Order" : "C5650",
+  "Order" : "D3633",
   "Due Date" : "26 Dec 2026",
-  "Barcode" : "*C5650-1-3*",
-  "Store Name" : "CR Park",
-  "Garment" : "Coat",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "D3629",
-  "Due Date" : "25 Dec 2026",
-  "Barcode" : "*D3629-1-5*",
+  "Barcode" : "*D3633-3-5*",
   "Store Name" : "Defence Colony",
-  "Garment" : "Jeans",
+  "Garment" : "Pillow Covers (Cotton)",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
   "Order" : "D3633",
   "Due Date" : "26 Dec 2026",
-  "Barcode" : "*D3633-1-5*",
+  "Barcode" : "*D3633-4-5*",
   "Store Name" : "Defence Colony",
-  "Garment" : "Pants",
+  "Garment" : "Pillow Covers (Cotton)",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "D3634",
-  "Due Date" : "25 Dec 2026",
-  "Barcode" : "*D3634-1-5*",
+  "Order" : "D3642",
+  "Due Date" : "26 Dec 2026",
+  "Barcode" : "*D3642-1-5*",
   "Store Name" : "Defence Colony",
-  "Garment" : "Garment 1",
-  "Service" : "WI",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21111",
-  "Due Date" : "26 Dec 2026",
-  "Barcode" : "*G21111-3-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Shirt",
+  "Garment" : "Bed Spread Single",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
 }, {
-  "Order" : "G21119",
-  "Due Date" : "26 Dec 2026",
-  "Barcode" : "*G21119-1-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Jacket (heavy)",
-  "Service" : "DC",
-  "Receive in workshop" : "",
-  "Customer" : ""
-}, {
-  "Order" : "G21119",
-  "Due Date" : "26 Dec 2026",
-  "Barcode" : "*G21119-2-1*",
-  "Store Name" : "Greenpark",
-  "Garment" : "Jacket (heavy)",
+  "Order" : "D3643",
+  "Due Date" : "27 Dec 2026",
+  "Barcode" : "*D3643-10-5*",
+  "Store Name" : "Defence Colony",
+  "Garment" : "Coat",
   "Service" : "DC",
   "Receive in workshop" : "",
   "Customer" : ""
