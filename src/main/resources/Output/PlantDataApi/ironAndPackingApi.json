@@ -13,20 +13,6 @@
   "Garment" : "Hat",
   "Service" : "DC"
 }, {
-  "Order" : "D3652",
-  "Due Date" : "28 Dec 2026",
-  "Barcode" : "*D3652-1-5*",
-  "Customer" : "Ms Sumeru INC",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
-  "Order" : "D3656",
-  "Due Date" : "28 Dec 2026",
-  "Barcode" : "*D3656-1-5*",
-  "Customer" : "Ms sanjana",
-  "Garment" : "Sweater (Full Sleeve)",
-  "Service" : "DC"
-}, {
   "Order" : "D3656",
   "Due Date" : "28 Dec 2026",
   "Barcode" : "*D3656-2-5*",
@@ -41,27 +27,6 @@
   "Garment" : "T Shirt",
   "Service" : "DC"
 }, {
-  "Order" : "G21152",
-  "Due Date" : "30 Dec 2026",
-  "Barcode" : "*G21152-1-1*",
-  "Customer" : "Ms nisha davar",
-  "Garment" : "Kurta Heavy",
-  "Service" : "DC"
-}, {
-  "Order" : "G21156",
-  "Due Date" : "30 Dec 2026",
-  "Barcode" : "*G21156-3-1*",
-  "Customer" : "Arjun",
-  "Garment" : "Jeans",
-  "Service" : "DC"
-}, {
-  "Order" : "G21156",
-  "Due Date" : "30 Dec 2026",
-  "Barcode" : "*G21156-4-1*",
-  "Customer" : "Arjun",
-  "Garment" : "Jeans",
-  "Service" : "DC"
-}, {
   "Order" : "G21158",
   "Due Date" : "28 Dec 2026",
   "Barcode" : "*G21158-3-1*",
@@ -74,13 +39,6 @@
   "Barcode" : "*G21161-1-1*",
   "Customer" : "Mr Rakesh Gupta",
   "Garment" : "Jacket",
-  "Service" : "DC"
-}, {
-  "Order" : "G21161",
-  "Due Date" : "30 Dec 2026",
-  "Barcode" : "*G21161-3-1*",
-  "Customer" : "Mr Rakesh Gupta",
-  "Garment" : "Pants",
   "Service" : "DC"
 }, {
   "Order" : "G21164",
