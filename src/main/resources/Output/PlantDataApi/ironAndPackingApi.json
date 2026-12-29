@@ -1,4 +1,32 @@
 [ {
+  "Order" : "C5689",
+  "Due Date" : "02 Jan 2027",
+  "Barcode" : "*C5689-4-3*",
+  "Customer" : "kanishk",
+  "Garment" : "Sweat Shirt",
+  "Service" : "DC"
+}, {
+  "Order" : "C5689",
+  "Due Date" : "02 Jan 2027",
+  "Barcode" : "*C5689-5-3*",
+  "Customer" : "kanishk",
+  "Garment" : "Jacket",
+  "Service" : "DC"
+}, {
+  "Order" : "D3663",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*D3663-1-5*",
+  "Customer" : "sharad",
+  "Garment" : "Pyjama (Light)",
+  "Service" : "DC"
+}, {
+  "Order" : "D3663",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*D3663-2-5*",
+  "Customer" : "sharad",
+  "Garment" : "Undershirt",
+  "Service" : "DC"
+}, {
   "Order" : "G21141",
   "Due Date" : "28 Dec 2026",
   "Barcode" : "*G21141-12-1*",
@@ -11,6 +39,34 @@
   "Barcode" : "*G21178-2-1*",
   "Customer" : "Ms kajal",
   "Garment" : "Coat",
+  "Service" : "DC"
+}, {
+  "Order" : "G21183",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*G21183-1-1*",
+  "Customer" : "Ms Rinki dahiya",
+  "Garment" : "Long Jacket",
+  "Service" : "DC"
+}, {
+  "Order" : "G21183",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*G21183-3-1*",
+  "Customer" : "Ms Rinki dahiya",
+  "Garment" : "Jacket",
+  "Service" : "DC"
+}, {
+  "Order" : "G21185",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*G21185-1-1*",
+  "Customer" : "Ms mala sharma",
+  "Garment" : "Coat",
+  "Service" : "DC"
+}, {
+  "Order" : "G21188",
+  "Due Date" : "31 Dec 2026",
+  "Barcode" : "*G21188-1-1*",
+  "Customer" : "shilpy jain",
+  "Garment" : "Jacket",
   "Service" : "DC"
 }, {
   "Order" : "S4221",
